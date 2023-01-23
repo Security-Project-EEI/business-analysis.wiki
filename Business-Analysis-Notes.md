@@ -22,7 +22,7 @@ Only the best goods and services will be created and supported by GWB Integrated
 ## 3. Overview
 Tampa, Florida serves as the home of GWB Integrated Technologies. With various areas in Florida (Pasco, Pinellas, Manatee, and Polk Counties), this location has experienced the Tampa Bay Area's fastest growth over the last 20 years. While overseeing ADT, Vivant, Simply Safe, and Blink, GWB management established its foundations in the industrial market with a focus on bringing the newest integrated technologies to the industrial, residential, and commercial manufacturing accounts served by those security firms.
 
-[INSERT DIAGRAMMATIC DESCRIPTION](https://drive.google.com/file/d/1o5dE0V_Gve-BlT1c1gkvVVb-AbNXfQ4C/view?usp=sharing)
+[DIAGRAMMATIC DESCRIPTION](https://drive.google.com/file/d/1o5dE0V_Gve-BlT1c1gkvVVb-AbNXfQ4C/view?usp=sharing)
 
 ## 4. Definitions
 RMR (Reoccurring Monthly Revenue)
