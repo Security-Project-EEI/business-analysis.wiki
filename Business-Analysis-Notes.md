@@ -61,6 +61,75 @@ Database configuration-
 ## 1. Business processes
 
 ## 2. Business operational policies and rules
+EEI SECURITY, INC.
+
+Safe Working Environment
+Safety is the key factor of EEI Security in order to generate productivity and success. The different types of security systems in our office, which can ensure safe working environment are: CCTV system, Fire alarming, Fire extinguisher, Emergency exit door and physical security system.
+EEI SECURITY, INC. COMPANY POLICY & GUIDELINES: 
+
+HOURS & OVERTIME:
+Service Technicians/Installers start at 8:00 – 17:00 (This time does not include travel time from job to home)
+(1) Hour lunch break to be taken mid-day as it best fits into your daily schedule.
+Working through your lunch break is not recommended and will not be compensated. 
+ANY paid overtime must be Pre-Authorized
+
+
+TARDINESS:
+Tardiness causes a serious impact on service to our customers, thus creating late appointments the entire work day/it also places a burden on your co-workers to have to pick up the slack.
+Repeated tardiness could result in time docked for 1 hour for each 15minutes tardy.
+
+USE OF COMPANY VEHICLE:
+Company vehicles are for Company Business Only, Techs are, under no circumstances, allowed to drive a company vehicle for Personal use. No other person is permitted to drive company vehicle at any time. Any violation of this policy will cause employee to be considered for termination of employment.
+
+TRANSPORTATION TO JOB SITES:
+If more than one tech is working on the same job, only one vehicle is to be used unless specific exception is made by Office Supervisor. Gas is currently a large percentage of our operating cost and we must eliminate any unnecessary expense whenever possible.
+
+GAS CARDS:
+Gas purchases are for company use only. Purchases made on weekends will be considered unauthorized and subject to payroll deductions. All gas receipts must be turned in immediately with mileage notations. Gas purchases are never authorized for your personally owned vehicles. 
+
+SICK TIME: (FULL TIME EMPLOYEES ONLY)
+An employee is eligible after (3) months of employment. Sick time will be earned at the rate of ½ day per month, not to exceed 6 days per year.
+Sick Time is “Sick Time” – in other words, you are too ill to report to work. If abused, employee will become ineligible for this benefit.
+
+continued on page 2
+
+Employee must call immediate Supervisor at the office by 8:00a.m. each day he/she is too ill to report to work. Employee must speak directly to Supervisor, not on call service.
+If employee is out ill a 2nd day, he/she must furnish proof of Dr.’s visit upon return to work.
+If an employee has more than (3) “Sick Time Incidents” in the previous 12 months, this will be considered abuse of benefit.
+
+VACATION: (FULL TIME EMPLOYEES ONLY)
+Employee is eligible for Vacation time as follows:
+After:
+1 - 2 years :  1 week paid vacation
+3 - 9 years:   2 weeks paid vacation
+10+ years:    3 weeks paid vacation
+
+PERSONAL TIME:
+There is no Personal Time Benefit. Because time is taken off without pay does not mean it is acceptable business practice.
+Personal Time taken for a Dr.’s Appt. will be charged to your Sick time if available or Vacation Time if available.
+No hours lost can be made up in a pay period to make up for lost time. (ie. ½ hour lunch, etc.) 
+Personal Time other than that mentioned above will be considered “Non-Authorized Time Off” and can affect employee as follows:
+If employee accrues more than 10 hours “Non-Authorized” hours 
+during a calendar year, he/she will be considered a “Part Time” employee and will not have earned vacation and/or sick time for the following year.
+If employee accrues “Excessive Non-Authorized” hours to the point it 
+negatively affects job performance or company service to customers that employee will be considered for termination of employment.
+
+HOLIDAYS:
+Paid Holidays will be only those designated by the Company. If employee takes unauthorized or sick time (without a Dr.’s note), the day before or the day after a holiday, he/she will not receive pay for Holiday.
+Paid Holidays are as follows: New Years Day, Memorial Day, 4th of July, Thanksgiving & Christmas.
+
+PERSONAL PHONE CALLS:
+Personal Phone Calls during business hours will be limited to “Emergency Situations” or Brief calls with immediate family members. Please advise all others to phone you at your residence after business hours. Use of company cell phones are for official use only. Any excess (over allotted minutes) will be deducted from pay.
+
+OUT OF TOWN/OVERNIGHT TRAVEL(EXPENSE ACCOUNT):
+Employee will be reimbursed for travel and out of town related expenses for which receipts are submitted as follows:
+All travel & hotel expenses are arranged by Supervisor
+Breakfast & Dinner – Not to exceed $25.00 per day (Lunch is not reimbursable as this expense would be incurred if you were not out of town) 
+
+
+ FULL TIME/PART TIME EMPLOYEES:
+ An Employee working 30 Hours of Less per week will be considered Part Time.
+ Part Time Employees are not eligible for Sick pay, Vacation pay, or Holiday pay.
 
 ## 3. Business operational constraints
 
