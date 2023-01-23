@@ -29,3 +29,43 @@ RMR (Reoccurring Monthly Revenue)
 
 ## 5. Major stakeholders
 President Greg Bateham - Oversees all of the operations of internal and external employees. In charge of customer service. Will monitor and oversee the development of the database system.
+
+# 2. References
+https://eeisecurity.com/
+Talked to Greg Bateham, President of EEI Security.
+
+# 3. Business Management Requirements
+
+## 1. Business Environment
+EEI Security is a state license holder, and contains alarm contractors. The company also requires registration from the county. The database system will require supervision from the county as well as formed under a contract of completion.
+
+Tampa, Florida is the base of operations for GWB Integrated Technologies, which also houses its industrial sales division. Due to our close proximity, we will be able to test the software's inventory-sharing and customer-support features and incorporate real-time feedback from users of the software at the designated company to the engineers who designed it. 
+
+## 2. Mission, Goals, and Objectives
+The Database system will help grow the RMR, by modifying the database, EEI Security will have access to bringing in new clients and increasing revenue for the company as a whole.
+
+## 3. Business Model
+Utilizing existing clients via the database, the system will be referring additional clients under the supervision of the stakeholder, and will be assisted by the stakeholder's employees in the completion of said project.
+
+## 4. Information Environment
+Applications for EEI Security, Inc.'s sales and customer support for the provided services and goods will be developed and supported by GWB Integrated Technologies. The staff will receive database-driven information and processing for routine customer service from the main database software product. A comprehensive source of information for work orders, services rendered or required, follow-up for service calls, and information on equipment requirements will be made available by the customized software. 
+
+GWB Integrated Technologies will create specialized customer service and business growth solutions. The majority of the work will be completed online as the number of clients increases throughout the state of Florida. Along with our own software offerings, GWB Integrated Technologies will also provide additional software from well-known manufacturers in the engineering software industry. 
+
+Project portfolio-
+Long term system plan-
+Database configuration-
+
+# 4. Business Operational Requirements
+
+## 1. Business processes
+
+## 2. Business operational policies and rules
+
+## 3. Business operational constraints
+
+## 4. Business operational modes
+
+## 5. Business operational quality
+
+## 6. Business structure
