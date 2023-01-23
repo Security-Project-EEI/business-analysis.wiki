@@ -1,9 +1,9 @@
-#1. Introduction#
+# 1. Introduction 
 
-## 1. Business purpose##
+## 1. Business purpose
 EEI Security provides residential and commercial service, access, and security. By implementing/improving the database system, EEI Security will have a more accessible and direct way of logging customers and products within their company.
 
-## 2. Business scope##
+## 2. Business scope
 EEI Security, Inc.
 Residential Security - Using security technology to reduce vulnerabilities in personal living spaces. Monitoring cameras, Adjusting thermostats, locking the front door. Surveillance, Home automation, Smoke detectors can be monitored with the alarm.
 Commercial - Business security, providing remote access through mobile solutions surveys, newest technologies, access control, using keyed access, fire monitor systems.
