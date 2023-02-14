@@ -133,7 +133,7 @@ Breakfast & Dinner – Not to exceed $25.00 per day (Lunch is not reimbursable a
  Part Time Employees are not eligible for Sick pay, Vacation pay, or Holiday pay.
 
 ## 3. Business operational constraints
-Project must be completed before the end of the semester; final due date TBD.
+Project must be completed before the end of the semester; final due date end of April.
 ## 4. Business operational modes
 Operational modes will involve production and evaluation.
 ## 5. Business operational quality
