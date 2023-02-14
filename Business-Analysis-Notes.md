@@ -203,16 +203,45 @@ Complete the acquisition and implementation plan and carry it out in accordance 
 
 ## 6.3 Preliminary support concept
 1.Create a support group in charge of looking after the database and assuring its performance and availability.
+
 2.Create a thorough support strategy that outlines steps for managing, maintaining, and troubleshooting the database.
+
 3.Monitor the database to find performance problems, security risks, and data integrity issues using automated tools and human checks.
+
 4.Utilize a combination of automatic alerts, incident management systems, and manual interventions to locate and address problems as rapidly as feasible.
+
 5.Create a routine maintenance schedule that includes activities like database backups, index upkeep, and query optimization.
+
 6.Continually educate and assist database users, including responding to inquiries, fixing problems, and offering advice on how to utilize the database best.
+
 7.Consider user and maintainer feedback when reviewing and enhancing the support strategy to make sure it stays effective and efficient.
+
 8.Keep lines of communication open with all parties involved, such as users, operators, and maintainers, to make sure they are aware of any problems and updates to the database.
+
 9. Make sure the database is secure by putting access restrictions in place, encrypting data, and taking other security precautions to guard against hacking and other unwanted access.
+
 10. Create a backup and disaster recovery plan to guarantee that, in the case of a system failure or other unanticipated incident, data can be restored swiftly and reliably.
+
 ## 6.4 Preliminary retirement concept
+1.Find the justifications for retiring the database, such as alterations in business needs, advancements in technology, or cost savings.
+
+2.Create a project plan, including with deadlines, milestones, and resource requirements, for retiring the database.
+
+3.Determine which data entities must be kept, then make sure they are securely backed up and transferred to the new system or archive.
+
+4.Find any data that is no longer required and destroy it while adhering to all applicable data privacy laws.
+
+5.Create a database decommissioning strategy that covers any required paperwork, data erasure, and notification of stakeholders.
+
+6.Inform all parties involved, such as database users, operators, and maintainers, of the retirement schedule.
+
+7.To reduce any impact on business operations, coordinate the retirement efforts with other IT systems and stakeholders.
+
+8.Dispose of the database's associated hardware, software, and network infrastructure in an eco-friendly manner after deactivating and removing them.
+
+9.Ascertain that all contractual and legal obligations for the database, such as those relating to software licensing, data retention, and privacy, are met.
+
+10.Make a final evaluation of the retirement process, taking into account any lessons learned or room for improvement.
 
 # 7. Project Constraints
 This project is time-sensitive and will require expeditious work. If measurable satisfactory results are completed, additional work may be requested to streamline the current database and add additional features to avoid future challenges.
