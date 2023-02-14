@@ -170,14 +170,23 @@ Data management: Operators are able to carry out recurring maintenance procedure
 
 ## 6.1 Preliminary acquisition concept
 1.Determine the database's business requirements, including its goal, reach, and intended use.
+
 2.Identify the database's technical requirements, including the backup and recovery protocols, storage capacity, and hardware and software requirements.
+
 3.Based on the technical and business requirements, choose the best SQL database management system (DBMS).
+
 4.Determine the DBMS's licensing and pricing structure, such as whether it is open-source or commercial, and take any continuing maintenance and support expenses into account.
+
 5.Create a project plan with dates, milestones, and resource requirements for procuring and installing the database.
+
 6. Define the data migration plan, including any necessary data cleansing and transformation procedures, for transferring any existing data to the new database.
+
 7. Test the chosen DBMS in a proof of concept (POC) or pilot project to make sure it satisfies the technical and business requirements.
+
 Complete the acquisition and implementation plan and carry it out in accordance with the project's set schedule.
+
 8. To make sure the database is reliable, secure, and performing at its best, execute testing and quality assurance procedures.
+
 9. To ensure the new database system's long-term survival, users, operators, and maintainers should be trained on how to utilize it. Additionally, ongoing support and maintenance protocols should be established.
 
 ## 6.2 Preliminary deployment concept
