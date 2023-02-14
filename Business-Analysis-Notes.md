@@ -144,16 +144,17 @@ Sturcture will be organized in a regular work then check-on state.
 # 5. Preliminary operational concept of proposed system
 
 ## 5.1 Preliminary operational concept
+In an effort to improve customer retention, EEI Security will like to proactively identify certain customer’s accounts to remedy before a specific technology, 3G cell communication, completes its sunset. The identification of these accounts shall result in three (3) separate report-based, electronic results accompanied with a specific automated task. These reports shall include:
 
-### a) operational policies and constraints;
+Call List – Identify all customers still requiring a 3G cellular communicator upgrade and create a report that includes the customer’s name and contact phone numbers and emails, when available.
 
-### b) description of the proposed system;
+Mail Out List – Identity all customers still requiring a 3G cellular communicator upgrade and generate a direct-mail letter for each customer identified.
 
-### c) modes of system operation;
+Work Order List – Identity all customers still requiring a 3G cellular communicator upgrade and generate a printable work order to be managed by the service team.
 
-### d) user classes and other involved personnel; and
+Each report will require specific identifiers, including: transmitter (panel type), cell device technology (3G or LTE), physical location address, names, and contact phone numbers. The ability to support these reports by each identifier is also a must.
 
-### e) support environment.
+The source data is kept within a custom built SQL database. The database is aged and has many redundancies and excessive tables within the database that were used for troubleshooting, congruent work, and specific data pulls over the years. We believe we have identified several separate tables that should assist with this data collection.
 
 ## 5.2 Preliminary operational scenarios
 
@@ -168,9 +169,11 @@ Sturcture will be organized in a regular work then check-on state.
 ## 6.4 Preliminary retirement concept
 
 # 7. Project Constraints
+This project is time-sensitive and will require expeditious work. If measurable satisfactory results are completed, additional work may be requested to streamline the current database and add additional features to avoid future challenges.
 
 # 8. Appendix
 
 # 8.1 Acronyms and abbreviations
+EEI 
 
  
