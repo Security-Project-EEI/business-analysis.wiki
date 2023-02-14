@@ -157,6 +157,14 @@ Each report will require specific identifiers, including: transmitter (panel typ
 The source data is kept within a custom built SQL database. The database is aged and has many redundancies and excessive tables within the database that were used for troubleshooting, congruent work, and specific data pulls over the years. We believe we have identified several separate tables that should assist with this data collection.
 
 ## 5.2 Preliminary operational scenarios
+Here are some instances of user, operator, and maintenance interactions with a system in various use contexts:
+
+Data entry: Through a web interface or a mobile application, users can enter data into the system. For instance, a salesperson can enter customer data, sold goods, and purchase information.
+
+
+Utilizing reporting tools or conducting SQL queries, users can access data from the system. A manager might create a report on sales data broken down by product, location, or time frame.
+
+Data management: Operators are able to carry out recurring maintenance procedures like database backups, software updates, and performance monitoring. The system can be tuned for optimum performance, for instance, by modifying memory allocation and query optimization.
 
 # 6. Other preliminary life-cycle concepts
 
