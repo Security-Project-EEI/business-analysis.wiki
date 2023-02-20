@@ -19,15 +19,19 @@ Conditions offer quantifiable characteristics that aid in validating and verifyi
 
 
 ## Characteristics of individual requirements
+The requirements should be necessary, appropriate, unambiguous, complete, singular, feasible, verifiable, correct and conforming. When a demand is defined as necessary, it signifies that it specifies an essential capacity, characteristic, constraint, or quality element. Suitable refers to the degree to which the requirement's precise objective and level of detail are appropriate for the entity to which they are applied. Complete means that the demand adequately explains the essential capability, characteristic, constraint, or quality element to satisfy the entity need. Unambiguous requirements are those that can only be understood in one way. Last but not least, the word singular denotes the fact that each need only specifies a single capability, characteristic, constraint, or quality element.
 
 ## Requirements language criteria
 Requirements should not use ambiguous or generic terms that are hard to verify or may be open to different interpretations; instead, they should specify "what" is required rather than "how" it should be done. Also, the book advises staying away from words that indicate completeness, gaps, and erroneous references. In a requirement's attributes or an associated document, assumptions made about the requirement should be listed and verified. Definitions ought to be placed in the text as declarative assertions rather than as requirements. (29418:2018 5.5.7).
 
 ## Requirements attributes
+The requirements in the chosen requirements repository should have the attributes attached to them. Unique identity, version numbers, owners, stakeholder priorities, risk, justification, difficulty, and kind are a few examples of crucial qualities. These characteristics help in recognizing pertinent requirements and organizing them into categories for analysis and allocation. They also provide additional context and information for managing requirements.
 
 # Sample Requirement Statement
 
 ## Characteristics of this individual requirement
+
+## Requirements language criteria
 
 ## Requirements attributes
 
