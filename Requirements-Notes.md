@@ -6,6 +6,8 @@ the software to be developed, while a process requirement is essentially a const
 process requirements.
 
 ## Functional and Non-functional Requirements
+Functional requirements describe the functions that the software is to execute, while Nonfunctional requirements are the ones that
+act to constrain the solution.
 
 ## Requirements Construct
 
