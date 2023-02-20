@@ -11,6 +11,12 @@ A product requirement is a need or constraint on the software that must be built
 Functional requirements describe the functions that the software will perform, while Nonfunctional requirements are the ones that work to limit the solution.
 
 ## Requirements Construct
+Well-formed requirements define what a system should be able to accomplish to solve a problem or take care of a stakeholder issue and are measurable, restricted, and verifiable. The text underlines the necessity of distinguishing between requirements and their related qualities as well as the fact that lower-level requirements should be in line with the higher-level system design.
+
+A requirement statement should be specific about the topic, the action to be taken, or the system limitation. It can be expressed in use cases or condition-action tables, and it can be written in natural language or another type of language. The paragraph advises utilizing particular verb tenses to denote the presence of requirements, such as "shall" for legally binding requirements, "will" for voluntary non-binding requirements, and "should" for preferred non-binding requirements. The recommendations stress the significance of employing positive assertions, the active voice, and avoiding negative imperatives and expressions like "must be able to" (29148:2018 5.2.4).
+
+Conditions offer quantifiable characteristics that aid in validating and verifying a need, whereas constraints place restrictions on the design solution or how the systems engineering process is to be applied. Examples of restrictions mentioned in the passage include physical size restrictions, financial limits, and pre-existing technological platforms. To show priority or relative relevance, requirements may be sorted or weighted, and scenario-based requirements might show how the system will act from the perspective of the user. It's critical to translate stakeholder needs into requirements without artificially restricting the range of possible solutions.
+
 
 ## Characteristics of individual requirements
 
