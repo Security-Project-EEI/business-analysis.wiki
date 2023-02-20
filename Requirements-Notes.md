@@ -19,9 +19,9 @@ Conditions offer quantifiable characteristics that aid in validating and verifyi
 
 
 ## Characteristics of individual requirements
-Requirements should not use ambiguous or generic terms that are hard to verify or may be open to different interpretations; instead, they should specify "what" is required rather than "how" it should be done. Also, the book advises staying away from words that indicate completeness, gaps, and erroneous references. In a requirement's attributes or an associated document, assumptions made about the requirement should be listed and verified. Definitions ought to be placed in the text as declarative assertions rather than as requirements.
 
 ## Requirements language criteria
+Requirements should not use ambiguous or generic terms that are hard to verify or may be open to different interpretations; instead, they should specify "what" is required rather than "how" it should be done. Also, the book advises staying away from words that indicate completeness, gaps, and erroneous references. In a requirement's attributes or an associated document, assumptions made about the requirement should be listed and verified. Definitions ought to be placed in the text as declarative assertions rather than as requirements. (29418:2018 5.5.7).
 
 ## Requirements attributes
 
