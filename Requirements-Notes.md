@@ -1,13 +1,10 @@
 # General Requirement Statement Notes
 
 ## Product and Process Requirements
-A product requirement is a need or constraint on
-the software to be developed, while a process requirement is essentially a constraint on the development of the software. Some software requirements generate implicit
-process requirements.
+A product requirement is a need or constraint on the software that must be built, while a process requirement is essentially a limitation on the software's development. Implicit process requirements are created by some software requirements.
 
 ## Functional and Non-functional Requirements
-Functional requirements describe the functions that the software is to execute, while Nonfunctional requirements are the ones that
-act to constrain the solution.
+Functional requirements describe the functions that the software will perform, while Nonfunctional requirements are the ones that work to limit the solution.
 
 ## Requirements Construct
 
