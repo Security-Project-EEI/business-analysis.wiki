@@ -30,11 +30,19 @@ The requirements in the chosen requirements repository should have the attribute
 There are many different kinds of criteria that are crucial for creating a system or piece of software. They include requirements for functionality and performance, interfaces, processes, non-functional quality requirements, usability and quality in use requirements, and human factors requirements. Performance is a property of function that is typically described numerically, whereas functional criteria explain how the system or system part functions. Process requirements are typically imposed through contracts or statements of work, whereas interface requirements describe how the system interacts with other systems or with other parts of the system. Transportability, survival, adaptability, portability, reusability, reliability, maintainability, and security are all criteria for quality. Usability and quality-in-use requirements are created to satisfy user needs, while human factors requirements specify the qualities that must be present for interactions with humans to be successful (29418:2018 5.2.8).
 
 # Sample Requirement Statement
+The Database shall display the statistics of users from a provided excel sheet who still have 3G services in order of alphabetical names.
 
 ## Characteristics of this individual requirement
+Appropriate: This requirement identifies the appropriate amount of constraints needs to accomplish the project from 29418-2018: 5.2.7.
+Conforming: This requirement uses the third syntax template from 29148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.
+Complete: This requirement adopted all three practices from 29148-2018 5.2.6 Note 1.
 
 ## Requirements language criteria
+This requirement meets the criteria for appropriate language, as there are no unfolded or ambiguous types found throughout the entire statement.
 
 ## Requirements attributes
+Identification: Identifier for database would be Security.Database.
+Priority: Highest
+Type: Product Requirement
 
 
