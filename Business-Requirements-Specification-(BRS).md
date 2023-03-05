@@ -210,10 +210,35 @@ To find the origin of the occurrence and minimize damage, forensic analysis is u
 In order to return the system to regular operation and stop further occurrences, recovery processes are carried out.
 
 ## 5. Business operational quality
-Operational quality will be at peak during the performance of this system.
+The following qualities will be included within the business operations:
+
+### Accuracy
+* The security database system's capacity to accurately store and retrieve data is referred to as its accuracy.
+* To guarantee that data is accurately collected and retained, the system should be built and designed accordingly.
+* To guarantee data accuracy, routine data validation and cleansing activities should be carried out.
+
+### Availability
+* The security database system's usability refers to the authorized users' ability to access and utilize it when necessary.
+* To guarantee high availability and less downtime, the system should be configured and developed properly.
+* To make sure that the system can be restored in the event of a disaster, routine backups and disaster recovery protocols should be evaluated.
+
+### Reliability
+* The security database system's dependability is defined as its capacity to carry out its duties consistently and without mistakes.
+* The system should be set up and built to run consistently and without corrupting or losing data.
+* To guarantee system dependability, routine maintenance and testing activities should be carried out.
+
+### Security
+* A security database system's capacity to safeguard confidential data against unauthorized access, use, disclosure, or change is referred to as its level of security.
+* To guarantee that all security policies and procedures are followed, the system should be set and constructed accordingly.
+* To make sure the system is secure and in compliance with regulatory standards, regular security assessments and penetration testing should be carried out.
+
+### Usability
+* The security database system's usability is measured by how simple and intuitive it is to use.
+* The system should be built and set up to be simple to use and understand.
+* Users should receive instruction and assistance in order for them to operate the system correctly.
 
 ## 6. Business structure
-Sturcture will be organized in a regular work then check-on state.
+A security database system's business operational quality measures how well it complies with the organization's operational requirements and quality standards.
 
 # 5. Preliminary operational concept of proposed system
 
