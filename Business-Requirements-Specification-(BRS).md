@@ -30,10 +30,12 @@ RMR (Reoccurring Monthly Revenue)
 GWB (Gregory William Bateham)
 
 ## 5. Major stakeholders
-President Greg Bateham - Oversees all of the operations of internal and external employees. In charge of customer service. Will monitor and oversee the development of the database system.
+* President Greg Bateham - Oversees all of the operations of internal and external employees. In charge of customer service. Will monitor and oversee the development of the database system.
+* Richard Howell - Office Manager of EEI Security.
+* EEI Security
 
 # 2. References
-https://eeisecurity.com/
+[EEI Security website](https://eeisecurity.com)
 Talked to Greg Bateham, President of EEI Security.
 
 # 3. Business Management Requirements
@@ -44,10 +46,10 @@ EEI Security is a state license holder, and contains alarm contractors. The comp
 Tampa, Florida is the base of operations for GWB Integrated Technologies, which also houses its industrial sales division. Due to our close proximity, we will be able to test the software's inventory-sharing and customer-support features and incorporate real-time feedback from users of the software at the designated company to the engineers who designed it. 
 
 ## 2. Mission, Goals, and Objectives
-The Database system will help grow the RMR, by modifying the database, EEI Security will have access to bringing in new clients and increasing revenue for the company as a whole.
+The Database system will help grow the RMR, by modifying the database, EEI Security will have access to bringing in new clients and increasing revenue for the company as a whole. 
 
 ## 3. Business Model
-Utilizing existing clients via the database, the system will be referring additional clients under the supervision of the stakeholder, and will be assisted by the stakeholder's employees in the completion of said project.
+Utilizing existing clients via the database, the system will be referring additional clients under the supervision of the stakeholder, and will be assisted by the stakeholder's employees in the completion of said project. The original database will be provided in order to make alterations and create the new database for the system to use.
 
 ## 4. Information Environment
 Applications for EEI Security, Inc.'s sales and customer support for the provided services and goods will be developed and supported by GWB Integrated Technologies. The staff will receive database-driven information and processing for routine customer service from the main database software product. A comprehensive source of information for work orders, services rendered or required, follow-up for service calls, and information on equipment requirements will be made available by the customized software. 
@@ -55,13 +57,62 @@ Applications for EEI Security, Inc.'s sales and customer support for the provide
 GWB Integrated Technologies will create specialized customer service and business growth solutions. The majority of the work will be completed online as the number of clients increases throughout the state of Florida. Along with our own software offerings, GWB Integrated Technologies will also provide additional software from well-known manufacturers in the engineering software industry. 
 
 Project portfolio-
-Long term system plan-
-Database configuration-
+Project 1: Design and implementation of a database
+
+The purpose of this project is to create and install a database management system for the organization.
+Enhance data storage and retrieval, make data analysis easier, and boost data security are the goals.
+Duration: 6 months
+Results: Create and successfully implement a database system that satisfies the organization's requirements for data management and storage while also enhancing data security and data quality.
+
+Long term system plan- While creating a long-term system plan for a database system, a number of aspects need to be carefully taken into account, including the system's objectives, resources available, scalability, security, and stability.
+
+Project 2: Data integration and migration
+
+Goal: Integrate and migrate existing data from legacy systems into the new database system.
+Goals: Assure data correctness and consistency, limit data loss, and lessen disruption of company operations.
+Duration: 3 months
+Results: Ensure data correctness, consistency, and completeness by successfully migrating and integrating data from legacy systems into the new database system.
+
+Project 3: Database enhancement
+
+Goal: Boost the database system's scalability, reliability, and performance.
+Objectives: Boost system efficiency, guarantee scalability, and cut down on system outages.
+Duration: Ongoing
+Results: Always improve the database system's performance, guarantee scalability, and avoid delays.
+
+
+Project 4: Data compliance and security
+
+Goal: Create and implement data security measures to guard against unauthorized access to the database system and to ensure that it complies with all applicable laws and standards.
+Assure data availability, confidentiality, and integrity while adhering to all applicable data protection laws and guidelines.
+
+Duration: Ongoing 
+Results: Continued monitoring and improvement of data security measures to safeguard the database system from unwanted access and abide by pertinent data protection laws and regulations.
+
+Project 5: System improvements and updates
+
+The database system will be updated in terms of its hardware and software, as well as additional features and functionalities.
+Improve system dependability, increase system functionality, and enhance user experience are the goals.
+Duration: Ongoing
+Results: The database system needs to be upgraded and improved constantly in order to guarantee system dependability, increase functionality, and better user experience.
+
+Stakeholders can better understand the creation and evolution of the database system by cataloging these projects and their results in a project portfolio. Planning upcoming efforts and projects relating to the database system may benefit from this as well.
+
+Database Configuration- 
+General Configuration: 
+Set the character set, collation, and database name.
+Set the storage engine as the default.
+Activate binary logging for replication and backup needs.
 
 # 4. Business Operational Requirements
 
 ## 1. Business processes
-System will involve database structures.
+HR Procedures
+
+Save the personal and professional information of the clients.
+Keep tabs on an client's attendance, and leave status.
+For analysis and decision-making, create HR reports.
+Send and receive mail using a direct system.
 
 ## 2. Business operational policies and rules
 EEI SECURITY, INC.
@@ -135,11 +186,32 @@ Breakfast & Dinner – Not to exceed $25.00 per day (Lunch is not reimbursable a
  Part Time Employees are not eligible for Sick pay, Vacation pay, or Holiday pay.
 
 ## 3. Business operational constraints
-Project must be completed before the end of the semester; final due date end of April.
+Limitations for Access Control
+
+* The security database system should only be accessible to authorized individuals.
+* To prevent unauthorized access or system abuse, access control policies should be established and followed.
+* Users should be verified using authentication methods like passwords, fingerprints, or smart cards.
+
 ## 4. Business operational modes
-Operational modes will involve production and evaluation.
+### Standard Mode
+The security database system is completely functional in normal mode, and all security standards and practices are followed.
+Using their valid login credentials, users can access the system, and all access attempts are recorded and tracked.
+To make sure the system is running properly and adhering to regulatory standards, regular security audits and assessments are carried out.
+
+### In-Service Mode
+The security database system is momentarily taken down for maintenance or upgrades when in maintenance mode.
+Only authorized personnel are allowed access to the system, and all modifications and activity are registered and kept track of.
+To ensure that the system can be restored in the event of a disaster, routine backups and disaster recovery protocols are evaluated.
+
+### Emergency mode
+The security database system goes into emergency mode in the event of a security incident or data breach.
+Only authorized personnel are allowed access to the system, and all access attempts and usage are carefully observed and recorded.
+To find the origin of the occurrence and minimize damage, forensic analysis is used.
+In order to return the system to regular operation and stop further occurrences, recovery processes are carried out.
+
 ## 5. Business operational quality
 Operational quality will be at peak during the performance of this system.
+
 ## 6. Business structure
 Sturcture will be organized in a regular work then check-on state.
 
