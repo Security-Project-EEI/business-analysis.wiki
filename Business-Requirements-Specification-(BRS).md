@@ -26,6 +26,7 @@ Tampa, Florida serves as the home of GWB Integrated Technologies. With various a
 
 ## 4. Definitions
 RMR (Reoccurring Monthly Revenue)
+
 GWB (Gregory William Bateham)
 
 ## 5. Major stakeholders
