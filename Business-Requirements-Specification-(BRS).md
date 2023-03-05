@@ -1,7 +1,7 @@
 # 1. Introduction 
 
 ## 1. Business purpose
-EEI Security provides residential and commercial service, access, and security. By implementing/improving the database system, EEI Security will have a more accessible and direct way of logging customers and products within their company.
+EEI Security provides residential and commercial service, access, and security. By implementing/improving the database system, EEI Security will have a more accessible and direct way of logging customers and products within their company.  
 
 ## 2. Business scope
 EEI Security, Inc.
@@ -157,6 +157,9 @@ Work Order List – Identity all customers still requiring a 3G cellular communi
 Each report will require specific identifiers, including: transmitter (panel type), cell device technology (3G or LTE), physical location address, names, and contact phone numbers. The ability to support these reports by each identifier is also a must.
 
 The source data is kept within a custom built SQL database. The database is aged and has many redundancies and excessive tables within the database that were used for troubleshooting, congruent work, and specific data pulls over the years. We believe we have identified several separate tables that should assist with this data collection.
+
+See diagram below for reference 
+[Medium Fidelity Wireframe](https://drive.google.com/file/d/16vkAbGnn_O2MBm5X6GhcnZPeIQ82onyI/view?usp=sharing)
 
 ## 5.2 Preliminary operational scenarios
 Here are some instances of user, operator, and maintenance interactions with a system in various use contexts:
