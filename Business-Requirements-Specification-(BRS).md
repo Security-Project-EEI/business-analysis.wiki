@@ -327,5 +327,6 @@ This project is time-sensitive and will require expeditious work. If measurable 
 
 # 8.1 Acronyms and abbreviations
 EEI 
-
+RMR (Reoccurring Monthly Revenue)
+GWB (Gregory William Bateham)
  
