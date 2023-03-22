@@ -37,3 +37,5 @@ Prototyping: To help stakeholders better grasp the requirements, prototyping ent
 * User Stories: From the viewpoint of the end-user, user stories are succinct explanations of a software feature or functionality. By examining these user stories and identifying the particular features and functionalities necessary to satisfy the user's demands, requirements may be extracted from them.
 
 * Early iterations: Created to showcase particular features or functionalities. By dissecting these prototypes and defining the particular features and functionalities needed to support the prototype, requirements may be elicited from them.
+
+## [User Characteristics](https://github.com/Security-Project-EEI/business-analysis/wiki/User-Characteristics)
