@@ -7,7 +7,9 @@
 Data Storage Employees: Experienced and Non-experienced users that will be accessing the database using the provided on-site computers. They have intellect on data storage and pre-existing knowledge of how to work with database UI. However, there will be a plethora of employees that do not have experience with accessing the specific database we are creating with this project.
 
 ## Elicitation Plan
+
 Questions for Stakeholders:
+
 * What is the database utilized for and what is its purpose?
 * What tasks will be carried out by the database's main users, and who are they?
 * What kinds of information will be kept in the database, and how will it be set up?
@@ -20,7 +22,8 @@ Questions for Stakeholders:
 * What are the database's compliance and regulatory requirements?
 
 Prototype Plan:
-11. Determine the goal and scope of the database project: Prior to beginning the prototype, it's critical to comprehend the project's goals and objectives, the database's scope, and the stakeholders who will be participating.
+
+1. Determine the goal and scope of the database project: Prior to beginning the prototype, it's critical to comprehend the project's goals and objectives, the database's scope, and the stakeholders who will be participating.
 
 2. Define the essential features and functions: Determine the essential features and functionalities that must be exhibited in the prototype based on the project's goals and parameters. The prototype, for instance, might show how to add, modify, and delete products, search for products, and create reports if the database is intended to manage inventory.
 
@@ -35,6 +38,7 @@ Prototype Plan:
 7. Continue the procedure until all requirements have been adequately elicited and recorded. Test the prototype once more after each revision.
 
 User Stories Plan:
+
 1. Identify the stakeholders: List the parties that will be involved in the database project, such as the database administrators, business analysts, and end users.
 
 2. Hold user interviews: Do user interviews with each stakeholder to learn about their needs and collect their requirements. Ask open-ended inquiries and pay close attention to their answers.
