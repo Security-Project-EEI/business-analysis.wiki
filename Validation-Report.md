@@ -5,6 +5,7 @@ A crucial stage in making sure the finished product serves the intended purpose 
 * Prototype and test
 * Review and refine
 * Get approval
+
 In general, verifying requirements is a collaborative, feedback-based, and iterative process. You can make sure that the requirements are precise, comprehensive, and meet the demands of the client and end users by following these procedures.
 
 # Reviews and inspections
