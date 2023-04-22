@@ -30,3 +30,5 @@ The development team does alpha testing in a restricted setting before releasing
 OAT is a sort of testing that examines a system's operational readiness to ensure that it meets business requirements and can be effectively deployed and operated in a production environment. An OAT plan defines the testing approach and scope, as well as the testing environment and test cases that will be used to validate the system.
 
 The requirements engineering process, which includes obtaining, evaluating, documenting, and validating requirements for a software system, is critical in enabling behavioral requirements validation. Behavioral requirements explain the system's intended behavior and how it should respond to various inputs or stimuli. 
+
+There were multiple instances throughout the prototyping where I was able to meet specified needs with economic factors.
